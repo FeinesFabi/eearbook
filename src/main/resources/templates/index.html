@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${appName}">earbook</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body class="min-h-screen">
+<main class="mx-auto flex min-h-screen max-w-6xl flex-col justify-center px-6 py-12">
+    <div class="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
+        <section class="panel">
+            <span class="pill">Audiobook Assembly</span>
+            <h1 class="mt-6 font-display text-5xl leading-tight text-ink">earbook starter scaffold</h1>
+            <p class="mt-6 max-w-2xl text-lg leading-8 text-ink/75">
+                This project is ready for the implementation agent to add discovery, metadata extraction,
+                output generation, job persistence, and the multi-step UI flow defined in <code>agent-job.md</code>.
+            </p>
+            <dl class="mt-10 grid gap-4 sm:grid-cols-2">
+                <div class="rounded-2xl bg-fog/60 p-5">
+                    <dt class="text-sm font-semibold uppercase tracking-[0.15em] text-ink/50">Status</dt>
+                    <dd class="mt-2 text-xl font-semibold text-ink" th:text="${status}">Scaffolded starter</dd>
+                </div>
+                <div class="rounded-2xl bg-fog/60 p-5">
+                    <dt class="text-sm font-semibold uppercase tracking-[0.15em] text-ink/50">Port</dt>
+                    <dd class="mt-2 text-xl font-semibold text-ink">4200</dd>
+                </div>
+            </dl>
+        </section>
+
+        <aside class="panel">
+            <h2 class="font-display text-2xl text-ink">Prepared surfaces</h2>
+            <ul class="mt-6 space-y-3 text-sm leading-7 text-ink/75">
+                <li th:each="mode : ${modes}" th:text="${mode}">Interactive CLI</li>
+            </ul>
+
+            <h2 class="mt-10 font-display text-2xl text-ink">Planned pipeline</h2>
+            <ol class="mt-6 space-y-3 text-sm leading-7 text-ink/75">
+                <li th:each="step : ${pipeline}" th:text="${step}">Discover</li>
+            </ol>
+        </aside>
+    </div>
+</main>
+</body>
+</html>

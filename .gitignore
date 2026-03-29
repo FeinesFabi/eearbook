@@ -1,0 +1,12 @@
+/target/
+/build/
+/.gradle/
+/.idea/
+/.vscode/
+/.DS_Store
+*.iml
+application.db
+application.db-*
+jobs/
+generated/
+src/main/resources/static/css/app.css

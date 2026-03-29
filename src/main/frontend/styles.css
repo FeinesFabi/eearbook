@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-fog text-ink font-body;
+    background-image:
+      radial-gradient(circle at top right, rgba(168, 111, 45, 0.18), transparent 28%),
+      radial-gradient(circle at left center, rgba(109, 122, 71, 0.14), transparent 24%);
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-3xl border border-black/5 bg-white/90 p-8 shadow-card backdrop-blur;
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full border border-black/10 bg-white px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-ink/70;
+  }
+}

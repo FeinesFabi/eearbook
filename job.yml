@@ -1,0 +1,8 @@
+target: rockbox
+sourceDir: ./src/test/resources/fixtures/flat-book
+targetDir: ./generated
+outputFileName: output.m4b
+cover:
+web: false
+dryRun: true
+overwrite: false

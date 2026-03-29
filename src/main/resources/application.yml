@@ -1,0 +1,16 @@
+server:
+  port: 4200
+
+spring:
+  application:
+    name: earbook
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+  thymeleaf:
+    cache: false
+
+earbook:
+  persistence-mode: json
+  jobs-directory: jobs
+  database-path: application.db
